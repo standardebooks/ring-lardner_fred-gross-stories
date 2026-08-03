@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="se: https://standardebooks.org/vocab/1.0 rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
+<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://standardebooks.org/ebooks/ring-lardner/fred-gross-stories</dc:identifier>
 		<dc:date>2026-06-17T21:04:44Z</dc:date>
@@ -51,14 +51,14 @@
 		<meta property="schema:genre">Fiction</meta>
 		<meta property="schema:genre">Satire</meta>
 		<meta property="schema:genre">Shorts</meta>
-		<dc:description id="description">A police detective attempts to live the American dream in the Chicago suburbs.</dc:description>
-		<meta id="long-description" property="se:long-description" refines="#description">
+		<dc:abstract>A police detective attempts to live the American dream in the Chicago suburbs.</dc:abstract>
+		<dc:description>
 			&lt;p&gt;“Well Charley after alls said &amp;amp; did its the only life when you got children &amp;amp; if I was you Id get busy &amp;amp; get in to the game.”&lt;/p&gt;
 			&lt;p&gt;Fred A. Gross, assistant chief of detectives for the Chicago Police Department, is living the American Dream by leaving his South Side Chicago flat to build a house on greener pastures in the suburb of Allison, Illinois. Through a series of letters to his brother Charley in New York, Fred offers a revealing glimpse into the conflicts and schemes of his new life. Whether he’s dealing with dishonest contractors, feuding with his neighbors, or crafting a get-rich-quick scheme in the wartime stock market, Fred holds nothing back and shares almost every detail of his new life with his brother—no matter how those details make him look.&lt;/p&gt;
 			&lt;p&gt;&lt;a href="https://standardebooks.org/ebooks/ring-lardner"&gt;Ring Lardner&lt;/a&gt; originally published the Fred Gross stories in &lt;i&gt;The Red Book Magazine&lt;/i&gt; from 1915–1917. The first four stories were later novelized under the title &lt;i&gt;Own Your Own Home&lt;/i&gt;.&lt;/p&gt;
 			&lt;p&gt;As is often true of protagonists in Lardner’s epistolary stories, Fred Gross writes in an uneducated style and fills the page with countless spelling and grammatical errors. Also in common with Lardner’s other epistolary protagonists, he’s often oblivious to the social happenings around him, remaining blissfully ignorant of the fact that the true villain of his story isn’t his rude neighbors, nor the shady contractors or car salesmen, but rather his own lack of foresight, impulse control, and general social decorum.&lt;/p&gt;
 			&lt;p&gt;Though not as well-known as the &lt;a href="https://standardebooks.org/ebooks/ring-lardner/jack-keefe-stories"&gt;&lt;i&gt;Jack Keefe Stories&lt;/i&gt;&lt;/a&gt;, Fred Gross has a similar sort of hapless incompetence as Keefe, but with middle-class domestic life as the backdrop instead of professional baseball. Readers experience Fred Gross not as a parody of their celebrity idols, but as a parody of themselves and their own social circles.&lt;/p&gt;
-		</meta>
+		</dc:description>
 		<dc:language>en-US</dc:language>
 		<!-- Stories 1-4 -->
 		<dc:source>https://web.archive.org/web/20041019234945/http://www.tridget.com/lardnermania/oyoh/index.htm</dc:source>
